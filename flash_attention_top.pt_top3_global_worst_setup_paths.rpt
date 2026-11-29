@@ -1,0 +1,1096 @@
+****************************************
+Report : timing
+	collection of 3 path(s)
+	-nets
+	-transition_time
+	-capacitance
+	-sort_by slack
+Design : flash_attention_top
+Version: P-2019.03-SP5
+Date   : Wed May 13 19:58:06 2026
+****************************************
+
+
+  Startpoint: u_qk/result_reg_0__1__19_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: li_reg_0__26_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: reg2reg
+  Path Type: max
+  Max Data Paths Derating Factor  : 1.0500(cell)  1.0000(net)
+  Min Clock Paths Derating Factor : 0.9000(cell)  1.1000(net)
+  Max Clock Paths Derating Factor : 1.0500(cell)  1.0000(net)
+
+  Point                       Fanout    Cap      Trans       Incr       Path
+  -----------------------------------------------------------------------------
+  clock clk (rise edge)                         0.0000     0.0000     0.0000
+  clock network delay (ideal)                              0.0000     0.0000
+  u_qk/result_reg_0__1__19_/CP (DFCNQD2BWP16P90)
+                                                0.0000     0.0000     0.0000 r
+  u_qk/result_reg_0__1__19_/Q (DFCNQD2BWP16P90)
+                                                0.0000     0.0483 *   0.0483 f
+  u_qk/result[2251] (net)        3   0.0044 
+  U54746/ZN (NR4D2BWP16P90)                     0.0000     0.0210 *   0.0693 r
+  n183332 (net)                  1   0.0009 
+  U40319/Z (AN3D4BWP16P90)                      0.0000     0.0252 *   0.0945 r
+  n28268 (net)                   1   0.0035 
+  U50140/ZN (AOI21D8BWP16P90)                   0.0000     0.0136 *   0.1081 f
+  n28267 (net)                   1   0.0126 
+  U35535/ZN (CKND16BWP16P90)                    0.0000     0.0136 *   0.1218 r
+  n183337 (net)                 15   0.0325 
+  U31289/ZN (OAI21D2BWP16P90)                   0.0000     0.0126 *   0.1344 f
+  n10917 (net)                   2   0.0028 
+  u_softmax/U15188/ZN (INR2D1BWP16P90)          0.0000     0.0178 *   0.1522 f
+  u_softmax/n8032 (net)          1   0.0017 
+  u_softmax/U11320/ZN (NR3D4BWP16P90)           0.0000     0.0168 *   0.1690 r
+  u_softmax/n5318 (net)          2   0.0039 
+  u_softmax/U10835/ZN (ND3D4BWP16P90)           0.0000     0.0157 *   0.1848 f
+  u_softmax/n5307 (net)          1   0.0020 
+  u_softmax/U8280/ZN (AOI21D4BWP16P90)          0.0000     0.0168 *   0.2016 r
+  u_softmax/n5306 (net)          1   0.0062 
+  u_softmax/U24470/ZN (NR2D12BWP16P90LVT)       0.0000     0.0126 *   0.2142 f
+  u_softmax/n5207 (net)         19   0.0290 
+  u_softmax/U16487/ZN (IAOI21D1BWP16P90)        0.0000     0.0178 *   0.2320 f
+  u_softmax/n8067 (net)          1   0.0006 
+  u_softmax/U14738/ZN (AOI22D1BWP16P90)         0.0000     0.0157 *   0.2478 r
+  u_softmax/n8068 (net)          1   0.0009 
+  u_softmax/U14736/ZN (OAI31D2BWP16P90)         0.0000     0.0105 *   0.2583 f
+  u_softmax/n8078 (net)          1   0.0008 
+  u_softmax/U5277/ZN (OAI21D1BWP20P90)          0.0000     0.0157 *   0.2740 r
+  u_softmax/n7060 (net)          1   0.0008 
+  u_softmax/U25907/ZN (AOI211D2BWP16P90LVT)     0.0000     0.0126 *   0.2866 f
+  u_softmax/n7057 (net)          1   0.0028 
+  u_softmax/U25906/ZN (IND2D8BWP16P90LVT)       0.0000     0.0231 *   0.3097 f
+  u_softmax/n8129 (net)         16   0.0251 
+  u_softmax/U5504/Z (MUX2D2BWP16P90)            0.0000     0.0252 *   0.3349 r
+  u_softmax/n8175 (net)          3   0.0023 
+  u_softmax/U8709/ZN (OAI211D2BWP16P90)         0.0000     0.0147 *   0.3496 f
+  u_softmax/n8144 (net)          1   0.0008 
+  u_softmax/U8010/ZN (AOI211D2BWP16P90)         0.0000     0.0147 *   0.3643 r
+  u_softmax/n8147 (net)          1   0.0011 
+  u_softmax/U27042/ZN (NR2D2BWP16P90LVT)        0.0000     0.0105 *   0.3748 f
+  u_softmax/n8177 (net)          2   0.0037 
+  u_softmax/U25846/ZN (NR2D4BWP16P90LVT)        0.0000     0.0157 *   0.3906 r
+  u_softmax/n6892 (net)          6   0.0113 
+  u_softmax/U12947/Z (MUX2D2BWP16P90)           0.0000     0.0262 *   0.4168 f
+  u_softmax/n8212 (net)          3   0.0029 
+  u_softmax/U5181/ZN (AOI22D2BWP16P90)          0.0000     0.0199 *   0.4368 r
+  u_softmax/n8209 (net)          3   0.0035 
+  u_softmax/U5159/ZN (ND4D1BWP16P90)            0.0000     0.0210 *   0.4578 f
+  u_softmax/n8186 (net)          1   0.0007 
+  u_softmax/U15947/ZN (CKNR2D2BWP16P90)         0.0000     0.0168 *   0.4746 r
+  u_softmax/n8187 (net)          1   0.0021 
+  u_softmax/U24208/ZN (OAI31D4BWP16P90LVT)      0.0000     0.0136 *   0.4882 f
+  u_softmax/n6664 (net)          1   0.0041 
+  u_softmax/U25770/ZN (ND3D8BWP16P90LVT)        0.0000     0.0126 *   0.5008 r
+  u_softmax/n8255 (net)         14   0.0204 
+  u_softmax/U11954/Z (MUX2D2BWP16P90)           0.0000     0.0305 *   0.5313 f
+  u_softmax/n8292 (net)          3   0.0047 
+  u_softmax/U6875/ZN (AOI22D4BWP16P90)          0.0000     0.0126 *   0.5439 r
+  u_softmax/n2191 (net)          1   0.0021 
+  u_softmax/U21965/ZN (ND3D4BWP16P90LVT)        0.0000     0.0147 *   0.5586 f
+  u_softmax/n2260 (net)          2   0.0046 
+  u_softmax/U9297/ZN (CKNR2D8BWP16P90)          0.0000     0.0115 *   0.5701 r
+  u_softmax/n8264 (net)          2   0.0058 
+  u_softmax/U8940/ZN (CKNR2D8BWP16P90)          0.0000     0.0115 *   0.5817 f
+  u_softmax/n8290 (net)          3   0.0094 
+  u_softmax/U5499/Z (MUX2D4BWP16P90)            0.0000     0.0252 *   0.6069 r
+  u_softmax/n8333 (net)          3   0.0046 
+  u_softmax/U5057/ZN (INVD1BWP16P90)            0.0000     0.0084 *   0.6153 f
+  u_softmax/n8314 (net)          1   0.0009 
+  u_softmax/U16979/ZN (AOI22D2BWP16P90)         0.0000     0.0136 *   0.6289 r
+  u_softmax/n8320 (net)          2   0.0018 
+  u_softmax/U6800/ZN (AOI21D2BWP16P90)          0.0000     0.0147 *   0.6436 f
+  u_softmax/n8323 (net)          1   0.0013 
+  u_softmax/U8942/ZN (OAI21D2BWP16P90)          0.0000     0.0168 *   0.6604 r
+  u_softmax/n6793 (net)          1   0.0027 
+  u_softmax/U25825/ZN (NR2D4BWP16P90LVT)        0.0000     0.0105 *   0.6709 f
+  u_softmax/n8344 (net)          3   0.0090 
+  u_softmax/U6801/ZN (CKND2BWP16P90)            0.0000     0.0094 *   0.6804 r
+  u_softmax/n8339 (net)          2   0.0029 
+  u_softmax/U12316/Z (MUX2D2BWP16P90)           0.0000     0.0210 *   0.7014 f
+  u_softmax/n8371 (net)          2   0.0014 
+  u_softmax/U12315/ZN (INVD1BWP16P90)           0.0000     0.0094 *   0.7108 r
+  u_softmax/n8423 (net)          2   0.0016 
+  u_softmax/U4991/ZN (OAI22D1BWP16P90)          0.0000     0.0210 *   0.7318 f
+  u_softmax/n8372 (net)          1   0.0020 
+  u_softmax/U12317/ZN (OAOI211D4BWP16P90)       0.0000     0.0189 *   0.7507 r
+  u_softmax/n8388 (net)          1   0.0021 
+  u_softmax/U21961/ZN (OAI21D4BWP16P90LVT)      0.0000     0.0126 *   0.7633 f
+  u_softmax/n2156 (net)          2   0.0054 
+  u_softmax/U21960/ZN (AOI21D8BWP16P90LVT)      0.0000     0.0200 *   0.7833 r
+  u_softmax/n6795 (net)         16   0.0268 
+  u_softmax/U14950/Z (MUX2D2BWP16P90)           0.0000     0.0294 *   0.8127 f
+  u_softmax/n8473 (net)          4   0.0032 
+  u_softmax/U16118/ZN (MAOI22D1BWP16P90)        0.0000     0.0126 *   0.8253 r
+  u_softmax/n2376 (net)          1   0.0010 
+  u_softmax/U16117/ZN (INR2D2BWP16P90)          0.0000     0.0221 *   0.8473 r
+  u_softmax/n2139 (net)          2   0.0026 
+  u_softmax/U8303/ZN (IND3D4BWP16P90)           0.0000     0.0147 *   0.8620 f
+  u_softmax/n2138 (net)          1   0.0020 
+  u_softmax/U8302/ZN (AOI21D4BWP16P90)          0.0000     0.0179 *   0.8799 r
+  u_softmax/n2137 (net)          1   0.0062 
+  u_softmax/U18414/ZN (NR3D12BWP16P90LVT)       0.0000     0.0126 *   0.8925 f
+  u_softmax/n8475 (net)         16   0.0268 
+  u_softmax/U4895/Z (MUX2D1BWP16P90)            0.0000     0.0263 *   0.9187 r
+  u_softmax/n8524 (net)          3   0.0036 
+  u_softmax/U11138/ZN (CKND2BWP16P90)           0.0000     0.0073 *   0.9261 f
+  u_softmax/n8478 (net)          1   0.0009 
+  u_softmax/U6806/ZN (AOI22D2BWP16P90)          0.0000     0.0137 *   0.9397 r
+  u_softmax/n8479 (net)          1   0.0018 
+  u_softmax/U24554/ZN (ND3D4BWP16P90LVT)        0.0000     0.0126 *   0.9523 f
+  u_softmax/n5341 (net)          2   0.0029 
+  u_softmax/U10706/ZN (INR2D4BWP16P90)          0.0000     0.0147 *   0.9670 r
+  u_softmax/n8495 (net)          2   0.0058 
+  u_softmax/U13574/ZN (CKNR2D8BWP16P90)         0.0000     0.0126 *   0.9796 f
+  u_softmax/n8523 (net)          3   0.0071 
+  u_softmax/U25877/ZN (OAI21D8BWP16P90LVT)      0.0000     0.0126 *   0.9922 r
+  u_softmax/n8545 (net)         14   0.0266 
+  u_softmax/U5507/ZN (ND2D4BWP16P90)            0.0000     0.0126 *   1.0048 f
+  u_softmax/n1539 (net)          1   0.0021 
+  u_softmax/U7835/ZN (OAI21D4BWP16P90)          0.0000     0.0094 *   1.0143 r
+  u_softmax/n8556 (net)          3   0.0040 
+  u_softmax/U7535/ZN (OAI22D4BWP16P90)          0.0000     0.0136 *   1.0279 f
+  u_softmax/n1241 (net)          1   0.0020 
+  u_softmax/U7534/ZN (AOI21D4BWP16P90)          0.0000     0.0126 *   1.0405 r
+  u_softmax/n1240 (net)          1   0.0020 
+  u_softmax/U7395/ZN (OAI21D4BWP16P90)          0.0000     0.0105 *   1.0510 f
+  u_softmax/n1061 (net)          2   0.0021 
+  u_softmax/U6792/ZN (IND2D2BWP16P90)           0.0000     0.0094 *   1.0605 r
+  u_softmax/n1057 (net)          1   0.0018 
+  u_softmax/U6296/ZN (ND3D4BWP16P90)            0.0000     0.0115 *   1.0720 f
+  u_softmax/n548 (net)           1   0.0028 
+  u_softmax/U6295/ZN (AOI21D4BWP16P90)          0.0000     0.0158 *   1.0878 r
+  u_softmax/n8555 (net)          1   0.0041 
+  u_softmax/U25548/ZN (INR2D8BWP16P90LVT)       0.0000     0.0105 *   1.0983 f
+  u_softmax/n8572 (net)         11   0.0175 
+  u_softmax/U4748/Z (MUX2D1BWP16P90)            0.0000     0.0210 *   1.1193 r
+  u_softmax/n8652 (net)          2   0.0016 
+  u_softmax/U15413/ZN (NR2D1BWP16P90)           0.0000     0.0073 *   1.1266 f
+  u_softmax/n5324 (net)          1   0.0005 
+  u_softmax/U4734/ZN (NR3D1BWP16P90)            0.0000     0.0179 *   1.1445 r
+  u_softmax/n5323 (net)          1   0.0011 
+  u_softmax/U21839/ZN (AOAI211D2BWP16P90LVT)    0.0000     0.0147 *   1.1592 f
+  u_softmax/n8609 (net)          3   0.0021 
+  u_softmax/U22183/ZN (AOI31D1BWP16P90LVT)      0.0000     0.0179 *   1.1770 r
+  u_softmax/n8610 (net)          2   0.0034 
+  u_softmax/U22590/Z (BUFFD4BWP16P90LVT)        0.0000     0.0158 *   1.1928 r
+  u_softmax/n8654 (net)          5   0.0088 
+  u_softmax/U7987/ZN (CKND2D4BWP16P90)          0.0000     0.0084 *   1.2012 f
+  u_softmax/n1702 (net)          1   0.0021 
+  u_softmax/U7986/ZN (OAI21D4BWP16P90)          0.0000     0.0084 *   1.2096 r
+  u_softmax/n8706 (net)          3   0.0044 
+  u_softmax/U10421/ZN (OAI22D4BWP16P90)         0.0000     0.0168 *   1.2264 f
+  u_softmax/n8665 (net)          4   0.0045 
+  u_softmax/U7993/ZN (NR4D4BWP16P90)            0.0000     0.0221 *   1.2484 r
+  u_softmax/n3367 (net)          1   0.0020 
+  u_softmax/U7919/ZN (ND3D4BWP16P90)            0.0000     0.0158 *   1.2642 f
+  u_softmax/n3371 (net)          1   0.0018 
+  u_softmax/U23040/ZN (OAI22D4BWP16P90LVT)      0.0000     0.0126 *   1.2768 r
+  u_softmax/n8668 (net)          1   0.0041 
+  u_softmax/U27097/ZN (INR2D8BWP16P90LVT)       0.0000     0.0136 *   1.2904 f
+  u_softmax/n8705 (net)         16   0.0251 
+  u_softmax/U11976/Z (MUX2D2BWP16P90)           0.0000     0.0263 *   1.3167 r
+  u_softmax/n8734 (net)          3   0.0032 
+  u_softmax/U6954/Z (OR2D1BWP16P90)             0.0000     0.0147 *   1.3314 r
+  u_softmax/n4636 (net)          1   0.0010 
+  u_softmax/U8241/ZN (AOI31D2BWP16P90)          0.0000     0.0158 *   1.3471 f
+  u_softmax/n4645 (net)          1   0.0010 
+  u_softmax/U18785/ZN (AOI21D2BWP16P90LVT)      0.0000     0.0147 *   1.3618 r
+  u_softmax/n8715 (net)          2   0.0043 
+  u_softmax/U12506/ZN (OAI21D4BWP16P90)         0.0000     0.0158 *   1.3776 f
+  u_softmax/n4239 (net)          2   0.0041 
+  u_softmax/U14549/ZN (IND2D4BWP16P90)          0.0000     0.0094 *   1.3870 r
+  u_softmax/n6796 (net)          2   0.0031 
+  u_softmax/U15851/Z (MUX2D2BWP16P90)           0.0000     0.0252 *   1.4122 f
+  u_softmax/n8797 (net)          3   0.0035 
+  u_softmax/U4560/ZN (IND2D1BWP20P90)           0.0000     0.0105 *   1.4227 r
+  u_softmax/n6673 (net)          1   0.0009 
+  u_softmax/U15850/ZN (OAI21D2BWP16P90)         0.0000     0.0115 *   1.4343 f
+  u_softmax/n6672 (net)          1   0.0028 
+  u_softmax/U14550/ZN (OAI21D4BWP16P90)         0.0000     0.0137 *   1.4479 r
+  u_softmax/n6857 (net)          2   0.0026 
+  u_softmax/U24777/ZN (AOI21D2BWP16P90LVT)      0.0000     0.0115 *   1.4595 f
+  u_softmax/n6583 (net)          1   0.0016 
+  u_softmax/U23213/ZN (CKNR2D4BWP16P90LVT)      0.0000     0.0105 *   1.4700 r
+  u_softmax/n3676 (net)          3   0.0051 
+  u_softmax/U23211/ZN (IND2D8BWP16P90LVT)       0.0000     0.0115 *   1.4815 f
+  u_softmax/n6797 (net)          3   0.0181 
+  u_softmax/U25773/ZN (CKND12BWP16P90LVT)       0.0000     0.0073 *   1.4889 r
+  u_softmax/n6781 (net)          9   0.0120 
+  u_softmax/U8031/ZN (IND2D4BWP16P90)           0.0000     0.0084 *   1.4973 f
+  u_softmax/n6349 (net)          1   0.0021 
+  u_softmax/U11771/ZN (OAI21D4BWP16P90)         0.0000     0.0084 *   1.5057 r
+  u_softmax/n8849 (net)          3   0.0048 
+  u_softmax/U11772/ZN (OAI21D4BWP16P90)         0.0000     0.0094 *   1.5151 f
+  u_softmax/n8790 (net)          1   0.0009 
+  u_softmax/U11773/ZN (AOI21D2BWP16P90)         0.0000     0.0105 *   1.5256 r
+  u_softmax/n8825 (net)          2   0.0018 
+  u_softmax/U8978/ZN (OAI211D2BWP16P90)         0.0000     0.0210 *   1.5466 f
+  u_softmax/n8796 (net)          1   0.0028 
+  u_softmax/U21954/ZN (NR2D4BWP16P90LVT)        0.0000     0.0126 *   1.5592 r
+  u_softmax/n2125 (net)          2   0.0066 
+  u_softmax/U21953/ZN (AOI21D8BWP16P90LVT)      0.0000     0.0136 *   1.5729 f
+  u_softmax/n8870 (net)         11   0.0174 
+  u_softmax/U7498/ZN (CKND2BWP16P90)            0.0000     0.0136 *   1.5865 r
+  u_softmax/n2936 (net)          2   0.0040 
+  u_softmax/U7091/ZN (OAI21D4BWP16P90)          0.0000     0.0179 *   1.6044 f
+  u_softmax/sub_x_134_B_1_ (net)
+                                 5   0.0098 
+  u_softmax/U5577/Z (BUFFD16BWP16P90)           0.0000     0.0252 *   1.6296 f
+  u_softmax/m_tilde[49] (net)   20   0.0347 
+  u_softmax/U4003/ZN (INR2D2BWP16P90)           0.0000     0.0136 *   1.6432 r
+  u_softmax/n9484 (net)          2   0.0030 
+  u_softmax/U6074/ZN (AOI21D4BWP16P90)          0.0000     0.0094 *   1.6527 f
+  u_softmax/n9482 (net)          3   0.0030 
+  u_softmax/U6073/ZN (OAI21D4BWP16P90)          0.0000     0.0199 *   1.6726 r
+  u_softmax/n9462 (net)          5   0.0086 
+  u_softmax/U25206/ZN (AOI31D4BWP16P90LVT)      0.0000     0.0158 *   1.6884 f
+  u_softmax/n9435 (net)          5   0.0045 
+  u_softmax/U9380/ZN (OAI31D2BWP16P90)          0.0000     0.0179 *   1.7062 r
+  u_softmax/n9398 (net)          1   0.0017 
+  u_softmax/U9381/ZN (XNR2D4BWP16P90)           0.0000     0.0294 *   1.7356 f
+  u_softmax/n9566 (net)          3   0.0062 
+  u_softmax/U5526/ZN (INVD4BWP16P90)            0.0000     0.0084 *   1.7440 r
+  u_softmax/n9556 (net)          4   0.0055 
+  u_softmax/U9588/S (FA1D1BWP16P90)             0.0000     0.0441 *   1.7881 f
+  u_softmax/n9445 (net)          3   0.0024 
+  u_softmax/U14404/ZN (ND2D1BWP16P90)           0.0000     0.0105 *   1.7986 r
+  u_softmax/n2526 (net)          1   0.0009 
+  u_softmax/U2662/ZN (ND3D2BWP16P90)            0.0000     0.0220 *   1.8207 f
+  u_softmax/n9580 (net)          3   0.0045 
+  u_softmax/U11679/ZN (NR2D4BWP16P90)           0.0000     0.0116 *   1.8322 r
+  u_softmax/n9541 (net)          2   0.0015 
+  u_softmax/U9582/ZN (NR2D1BWP16P90)            0.0000     0.0126 *   1.8448 f
+  u_softmax/n2257 (net)          2   0.0024 
+  u_softmax/U9579/ZN (AOI21D2BWP16P90)          0.0000     0.0115 *   1.8564 r
+  u_softmax/n9543 (net)          1   0.0009 
+  u_softmax/U9383/ZN (OAI21D2BWP16P90)          0.0000     0.0105 *   1.8669 f
+  u_softmax/n9574 (net)          2   0.0018 
+  u_softmax/U7903/ZN (IAOI21D2BWP16P90)         0.0000     0.0126 *   1.8795 r
+  u_softmax/n1619 (net)          1   0.0017 
+  u_softmax/U7902/Z (XOR2D4BWP16P90)            0.0000     0.0294 *   1.9089 f
+  u_softmax/n7848 (net)          2   0.0044 
+  u_softmax/U9379/ZN (CKNR2D8BWP16P90)          0.0000     0.0094 *   1.9183 r
+  u_softmax/n3542 (net)          3   0.0043 
+  u_softmax/U9586/ZN (IND2D4BWP16P90)           0.0000     0.0094 *   1.9278 f
+  u_softmax/n2665 (net)          2   0.0024 
+  u_softmax/U6111/ZN (INR2D4BWP16P90)           0.0000     0.0137 *   1.9414 r
+  u_softmax/n2231 (net)          4   0.0060 
+  u_softmax/U1335/ZN (XNR2D2BWP20P90)           0.0000     0.0357 *   1.9771 r
+  u_softmax/n9628 (net)          1   0.0030 
+  u_softmax/U12075/ZN (XNR2D8BWP16P90)          0.0000     0.0284 *   2.0055 f
+  u_softmax/n13471 (net)         9   0.0125 
+  u_softmax/U1065/Z (MUX2D1BWP16P90)            0.0000     0.0304 *   2.0359 r
+  u_softmax/n13469 (net)         3   0.0059 
+  u_softmax/U6293/ZN (CKNR2D4BWP16P90)          0.0000     0.0115 *   2.0475 f
+  u_softmax/n4735 (net)          1   0.0008 
+  u_softmax/U9581/ZN (IAOI21D2BWP16P90)         0.0000     0.0126 *   2.0601 r
+  u_softmax/n4734 (net)          1   0.0016 
+  u_softmax/U6297/ZN (CKND2D4BWP16P90)          0.0000     0.0095 *   2.0695 f
+  u_softmax/P_tilde[932] (net)
+                                 2   0.0026 
+  u_softmax/U9587/S (FA1D1BWP16P90)             0.0000     0.0504 *   2.1199 r
+  u_softmax/n13828 (net)         2   0.0046 
+  u_softmax/U6014/Z (XOR2D4BWP16P90)            0.0000     0.0283 *   2.1483 f
+  u_softmax/n2418 (net)          1   0.0016 
+  u_softmax/U5471/Z (XOR2D4BWP16P90)            0.0000     0.0242 *   2.1724 r
+  u_softmax/n13870 (net)         2   0.0049 
+  u_softmax/U5393/ZN (INVD4BWP16P90)            0.0000     0.0084 *   2.1808 f
+  u_softmax/n1203 (net)          1   0.0048 
+  u_softmax/U5354/ZN (MAOI222D4BWP16P90)        0.0000     0.0136 *   2.1945 r
+  u_softmax/n13855 (net)         3   0.0037 
+  u_softmax/U5355/ZN (MAOI222D1BWP16P90)        0.0000     0.0168 *   2.2113 f
+  u_softmax/n1202 (net)          1   0.0015 
+  u_softmax/U5975/Z (XOR3D4BWP16P90)            0.0000     0.0452 *   2.2564 r
+  u_softmax/n295 (net)           2   0.0028 
+  u_softmax/U5974/ZN (CKNR2D4BWP16P90)          0.0000     0.0115 *   2.2680 f
+  u_softmax/n21090 (net)         3   0.0054 
+  u_softmax/U5482/ZN (NR2D4BWP16P90)            0.0000     0.0136 *   2.2816 r
+  u_softmax/n746 (net)           1   0.0035 
+  u_softmax/U5587/ZN (AOI21D8BWP16P90)          0.0000     0.0168 *   2.2984 f
+  u_softmax/n3479 (net)          6   0.0110 
+  u_softmax/U11650/ZN (OAI21D4BWP16P90)         0.0000     0.0147 *   2.3131 r
+  u_softmax/n21088 (net)         1   0.0030 
+  u_softmax/U11630/ZN (XNR2D8BWP16P90)          0.0000     0.0252 *   2.3383 f
+  u_softmax/l_tilde[116] (net)
+                                 6   0.0067 
+  u_update/U2120/Z (XOR2D4BWP16P90)             0.0000     0.0252 *   2.3635 r
+  u_update/n2928 (net)           2   0.0040 
+  u_update/U2119/ZN (OAI22D4BWP16P90)           0.0000     0.0126 *   2.3761 f
+  u_update/n1127 (net)           3   0.0035 
+  u_update/U863/ZN (CKNR2D2BWP16P90)            0.0000     0.0105 *   2.3866 r
+  u_update/n275 (net)            1   0.0014 
+  u_update/U778/ZN (MOAI22D2BWP16P90)           0.0000     0.0168 *   2.4034 f
+  u_update/n3020 (net)           3   0.0027 
+  u_update/U2241/ZN (XNR3D4BWP16P90)            0.0000     0.0462 *   2.4496 r
+  u_update/n3028 (net)           2   0.0039 
+  u_update/U1674/ZN (NR2D4BWP16P90)             0.0000     0.0073 *   2.4570 f
+  u_update/n1150 (net)           2   0.0023 
+  u_update/U2774/ZN (CKNR2D4BWP16P90)           0.0000     0.0084 *   2.4654 r
+  u_update/n958 (net)            1   0.0019 
+  u_update/U6615/ZN (OAOI211D4BWP16P90LVT)      0.0000     0.0105 *   2.4759 f
+  u_update/n3805 (net)           3   0.0031 
+  u_update/U6614/ZN (OAOI211D4BWP16P90LVT)      0.0000     0.0210 *   2.4969 r
+  u_update/n1518 (net)           8   0.0082 
+  u_update/U2531/ZN (ND3D1BWP16P90)             0.0000     0.0157 *   2.5126 f
+  u_update/n3686 (net)           1   0.0007 
+  u_update/U2006/ZN (ND2D1BWP16P90)             0.0000     0.0115 *   2.5242 r
+  u_update/n3689 (net)           1   0.0017 
+  u_update/U2264/Z (XOR2D4BWP16P90)             0.0000     0.0283 *   2.5525 f
+  u_update/n3833 (net)           2   0.0043 
+  u_update/U3860/ZN (IND2D4BWP16P90)            0.0000     0.0074 *   2.5599 r
+  u_update/n4252 (net)           3   0.0027 
+  u_update/U110/ZN (OAI21D2BWP16P90)            0.0000     0.0126 *   2.5725 f
+  u_update/n409 (net)            1   0.0020 
+  u_update/U2211/ZN (AOI21D4BWP16P90)           0.0000     0.0105 *   2.5830 r
+  u_update/n368 (net)            1   0.0020 
+  u_update/U2210/ZN (OAI21D4BWP16P90)           0.0000     0.0126 *   2.5956 f
+  u_update/n4170 (net)           2   0.0052 
+  u_update/U2251/ZN (AOI21D4BWP16P90)           0.0000     0.0157 *   2.6113 r
+  u_update/n4233 (net)           8   0.0052 
+  u_update/U2356/ZN (OAI21D1BWP16P90)           0.0000     0.0157 *   2.6271 f
+  u_update/n4077 (net)           1   0.0014 
+  u_update/U2355/ZN (XNR2D1BWP16P90)            0.0000     0.0200 *   2.6470 r
+  u_update/li_out[134] (net)     1   0.0006 
+  U45459/Z (AO21D1BWP16P90)                     0.0000     0.0147 *   2.6617 r
+  n1536 (net)                    1   0.0007 
+  li_reg_0__26_/D (DFQD2BWP16P90)               0.0000     0.0000 *   2.6617 r
+  data arrival time                                                   2.6617
+
+  clock clk (rise edge)                         0.0000     2.0000     2.0000
+  clock network delay (ideal)                              0.0000     2.0000
+  clock reconvergence pessimism                            0.0000     2.0000
+  clock uncertainty                                       -0.0100     1.9900
+  li_reg_0__26_/CP (DFQD2BWP16P90)                                    1.9900 r
+  library setup time                                      -0.0140 *   1.9760
+  data required time                                                  1.9760
+  -----------------------------------------------------------------------------
+  data required time                                                  1.9760
+  data arrival time                                                  -2.6617
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                   -0.6857
+
+
+  Startpoint: u_qk/result_reg_0__1__19_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: li_reg_0__22_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: reg2reg
+  Path Type: max
+  Max Data Paths Derating Factor  : 1.0500(cell)  1.0000(net)
+  Min Clock Paths Derating Factor : 0.9000(cell)  1.1000(net)
+  Max Clock Paths Derating Factor : 1.0500(cell)  1.0000(net)
+
+  Point                       Fanout    Cap      Trans       Incr       Path
+  -----------------------------------------------------------------------------
+  clock clk (rise edge)                         0.0000     0.0000     0.0000
+  clock network delay (ideal)                              0.0000     0.0000
+  u_qk/result_reg_0__1__19_/CP (DFCNQD2BWP16P90)
+                                                0.0000     0.0000     0.0000 r
+  u_qk/result_reg_0__1__19_/Q (DFCNQD2BWP16P90)
+                                                0.0000     0.0483 *   0.0483 f
+  u_qk/result[2251] (net)        3   0.0044 
+  U54746/ZN (NR4D2BWP16P90)                     0.0000     0.0210 *   0.0693 r
+  n183332 (net)                  1   0.0009 
+  U40319/Z (AN3D4BWP16P90)                      0.0000     0.0252 *   0.0945 r
+  n28268 (net)                   1   0.0035 
+  U50140/ZN (AOI21D8BWP16P90)                   0.0000     0.0136 *   0.1081 f
+  n28267 (net)                   1   0.0126 
+  U35535/ZN (CKND16BWP16P90)                    0.0000     0.0136 *   0.1218 r
+  n183337 (net)                 15   0.0325 
+  U31289/ZN (OAI21D2BWP16P90)                   0.0000     0.0126 *   0.1344 f
+  n10917 (net)                   2   0.0028 
+  u_softmax/U15188/ZN (INR2D1BWP16P90)          0.0000     0.0178 *   0.1522 f
+  u_softmax/n8032 (net)          1   0.0017 
+  u_softmax/U11320/ZN (NR3D4BWP16P90)           0.0000     0.0168 *   0.1690 r
+  u_softmax/n5318 (net)          2   0.0039 
+  u_softmax/U10835/ZN (ND3D4BWP16P90)           0.0000     0.0157 *   0.1848 f
+  u_softmax/n5307 (net)          1   0.0020 
+  u_softmax/U8280/ZN (AOI21D4BWP16P90)          0.0000     0.0168 *   0.2016 r
+  u_softmax/n5306 (net)          1   0.0062 
+  u_softmax/U24470/ZN (NR2D12BWP16P90LVT)       0.0000     0.0126 *   0.2142 f
+  u_softmax/n5207 (net)         19   0.0290 
+  u_softmax/U16487/ZN (IAOI21D1BWP16P90)        0.0000     0.0178 *   0.2320 f
+  u_softmax/n8067 (net)          1   0.0006 
+  u_softmax/U14738/ZN (AOI22D1BWP16P90)         0.0000     0.0157 *   0.2478 r
+  u_softmax/n8068 (net)          1   0.0009 
+  u_softmax/U14736/ZN (OAI31D2BWP16P90)         0.0000     0.0105 *   0.2583 f
+  u_softmax/n8078 (net)          1   0.0008 
+  u_softmax/U5277/ZN (OAI21D1BWP20P90)          0.0000     0.0157 *   0.2740 r
+  u_softmax/n7060 (net)          1   0.0008 
+  u_softmax/U25907/ZN (AOI211D2BWP16P90LVT)     0.0000     0.0126 *   0.2866 f
+  u_softmax/n7057 (net)          1   0.0028 
+  u_softmax/U25906/ZN (IND2D8BWP16P90LVT)       0.0000     0.0231 *   0.3097 f
+  u_softmax/n8129 (net)         16   0.0251 
+  u_softmax/U5504/Z (MUX2D2BWP16P90)            0.0000     0.0252 *   0.3349 r
+  u_softmax/n8175 (net)          3   0.0023 
+  u_softmax/U8709/ZN (OAI211D2BWP16P90)         0.0000     0.0147 *   0.3496 f
+  u_softmax/n8144 (net)          1   0.0008 
+  u_softmax/U8010/ZN (AOI211D2BWP16P90)         0.0000     0.0147 *   0.3643 r
+  u_softmax/n8147 (net)          1   0.0011 
+  u_softmax/U27042/ZN (NR2D2BWP16P90LVT)        0.0000     0.0105 *   0.3748 f
+  u_softmax/n8177 (net)          2   0.0037 
+  u_softmax/U25846/ZN (NR2D4BWP16P90LVT)        0.0000     0.0157 *   0.3906 r
+  u_softmax/n6892 (net)          6   0.0113 
+  u_softmax/U12947/Z (MUX2D2BWP16P90)           0.0000     0.0262 *   0.4168 f
+  u_softmax/n8212 (net)          3   0.0029 
+  u_softmax/U5181/ZN (AOI22D2BWP16P90)          0.0000     0.0199 *   0.4368 r
+  u_softmax/n8209 (net)          3   0.0035 
+  u_softmax/U5159/ZN (ND4D1BWP16P90)            0.0000     0.0210 *   0.4578 f
+  u_softmax/n8186 (net)          1   0.0007 
+  u_softmax/U15947/ZN (CKNR2D2BWP16P90)         0.0000     0.0168 *   0.4746 r
+  u_softmax/n8187 (net)          1   0.0021 
+  u_softmax/U24208/ZN (OAI31D4BWP16P90LVT)      0.0000     0.0136 *   0.4882 f
+  u_softmax/n6664 (net)          1   0.0041 
+  u_softmax/U25770/ZN (ND3D8BWP16P90LVT)        0.0000     0.0126 *   0.5008 r
+  u_softmax/n8255 (net)         14   0.0204 
+  u_softmax/U11954/Z (MUX2D2BWP16P90)           0.0000     0.0305 *   0.5313 f
+  u_softmax/n8292 (net)          3   0.0047 
+  u_softmax/U6875/ZN (AOI22D4BWP16P90)          0.0000     0.0126 *   0.5439 r
+  u_softmax/n2191 (net)          1   0.0021 
+  u_softmax/U21965/ZN (ND3D4BWP16P90LVT)        0.0000     0.0147 *   0.5586 f
+  u_softmax/n2260 (net)          2   0.0046 
+  u_softmax/U9297/ZN (CKNR2D8BWP16P90)          0.0000     0.0115 *   0.5701 r
+  u_softmax/n8264 (net)          2   0.0058 
+  u_softmax/U8940/ZN (CKNR2D8BWP16P90)          0.0000     0.0115 *   0.5817 f
+  u_softmax/n8290 (net)          3   0.0094 
+  u_softmax/U5499/Z (MUX2D4BWP16P90)            0.0000     0.0252 *   0.6069 r
+  u_softmax/n8333 (net)          3   0.0046 
+  u_softmax/U5057/ZN (INVD1BWP16P90)            0.0000     0.0084 *   0.6153 f
+  u_softmax/n8314 (net)          1   0.0009 
+  u_softmax/U16979/ZN (AOI22D2BWP16P90)         0.0000     0.0136 *   0.6289 r
+  u_softmax/n8320 (net)          2   0.0018 
+  u_softmax/U6800/ZN (AOI21D2BWP16P90)          0.0000     0.0147 *   0.6436 f
+  u_softmax/n8323 (net)          1   0.0013 
+  u_softmax/U8942/ZN (OAI21D2BWP16P90)          0.0000     0.0168 *   0.6604 r
+  u_softmax/n6793 (net)          1   0.0027 
+  u_softmax/U25825/ZN (NR2D4BWP16P90LVT)        0.0000     0.0105 *   0.6709 f
+  u_softmax/n8344 (net)          3   0.0090 
+  u_softmax/U6801/ZN (CKND2BWP16P90)            0.0000     0.0094 *   0.6804 r
+  u_softmax/n8339 (net)          2   0.0029 
+  u_softmax/U12316/Z (MUX2D2BWP16P90)           0.0000     0.0210 *   0.7014 f
+  u_softmax/n8371 (net)          2   0.0014 
+  u_softmax/U12315/ZN (INVD1BWP16P90)           0.0000     0.0094 *   0.7108 r
+  u_softmax/n8423 (net)          2   0.0016 
+  u_softmax/U4991/ZN (OAI22D1BWP16P90)          0.0000     0.0210 *   0.7318 f
+  u_softmax/n8372 (net)          1   0.0020 
+  u_softmax/U12317/ZN (OAOI211D4BWP16P90)       0.0000     0.0189 *   0.7507 r
+  u_softmax/n8388 (net)          1   0.0021 
+  u_softmax/U21961/ZN (OAI21D4BWP16P90LVT)      0.0000     0.0126 *   0.7633 f
+  u_softmax/n2156 (net)          2   0.0054 
+  u_softmax/U21960/ZN (AOI21D8BWP16P90LVT)      0.0000     0.0200 *   0.7833 r
+  u_softmax/n6795 (net)         16   0.0268 
+  u_softmax/U14950/Z (MUX2D2BWP16P90)           0.0000     0.0294 *   0.8127 f
+  u_softmax/n8473 (net)          4   0.0032 
+  u_softmax/U16118/ZN (MAOI22D1BWP16P90)        0.0000     0.0126 *   0.8253 r
+  u_softmax/n2376 (net)          1   0.0010 
+  u_softmax/U16117/ZN (INR2D2BWP16P90)          0.0000     0.0221 *   0.8473 r
+  u_softmax/n2139 (net)          2   0.0026 
+  u_softmax/U8303/ZN (IND3D4BWP16P90)           0.0000     0.0147 *   0.8620 f
+  u_softmax/n2138 (net)          1   0.0020 
+  u_softmax/U8302/ZN (AOI21D4BWP16P90)          0.0000     0.0179 *   0.8799 r
+  u_softmax/n2137 (net)          1   0.0062 
+  u_softmax/U18414/ZN (NR3D12BWP16P90LVT)       0.0000     0.0126 *   0.8925 f
+  u_softmax/n8475 (net)         16   0.0268 
+  u_softmax/U4895/Z (MUX2D1BWP16P90)            0.0000     0.0263 *   0.9187 r
+  u_softmax/n8524 (net)          3   0.0036 
+  u_softmax/U11138/ZN (CKND2BWP16P90)           0.0000     0.0073 *   0.9261 f
+  u_softmax/n8478 (net)          1   0.0009 
+  u_softmax/U6806/ZN (AOI22D2BWP16P90)          0.0000     0.0137 *   0.9397 r
+  u_softmax/n8479 (net)          1   0.0018 
+  u_softmax/U24554/ZN (ND3D4BWP16P90LVT)        0.0000     0.0126 *   0.9523 f
+  u_softmax/n5341 (net)          2   0.0029 
+  u_softmax/U10706/ZN (INR2D4BWP16P90)          0.0000     0.0147 *   0.9670 r
+  u_softmax/n8495 (net)          2   0.0058 
+  u_softmax/U13574/ZN (CKNR2D8BWP16P90)         0.0000     0.0126 *   0.9796 f
+  u_softmax/n8523 (net)          3   0.0071 
+  u_softmax/U25877/ZN (OAI21D8BWP16P90LVT)      0.0000     0.0126 *   0.9922 r
+  u_softmax/n8545 (net)         14   0.0266 
+  u_softmax/U5507/ZN (ND2D4BWP16P90)            0.0000     0.0126 *   1.0048 f
+  u_softmax/n1539 (net)          1   0.0021 
+  u_softmax/U7835/ZN (OAI21D4BWP16P90)          0.0000     0.0094 *   1.0143 r
+  u_softmax/n8556 (net)          3   0.0040 
+  u_softmax/U7535/ZN (OAI22D4BWP16P90)          0.0000     0.0136 *   1.0279 f
+  u_softmax/n1241 (net)          1   0.0020 
+  u_softmax/U7534/ZN (AOI21D4BWP16P90)          0.0000     0.0126 *   1.0405 r
+  u_softmax/n1240 (net)          1   0.0020 
+  u_softmax/U7395/ZN (OAI21D4BWP16P90)          0.0000     0.0105 *   1.0510 f
+  u_softmax/n1061 (net)          2   0.0021 
+  u_softmax/U6792/ZN (IND2D2BWP16P90)           0.0000     0.0094 *   1.0605 r
+  u_softmax/n1057 (net)          1   0.0018 
+  u_softmax/U6296/ZN (ND3D4BWP16P90)            0.0000     0.0115 *   1.0720 f
+  u_softmax/n548 (net)           1   0.0028 
+  u_softmax/U6295/ZN (AOI21D4BWP16P90)          0.0000     0.0158 *   1.0878 r
+  u_softmax/n8555 (net)          1   0.0041 
+  u_softmax/U25548/ZN (INR2D8BWP16P90LVT)       0.0000     0.0105 *   1.0983 f
+  u_softmax/n8572 (net)         11   0.0175 
+  u_softmax/U4748/Z (MUX2D1BWP16P90)            0.0000     0.0210 *   1.1193 r
+  u_softmax/n8652 (net)          2   0.0016 
+  u_softmax/U15413/ZN (NR2D1BWP16P90)           0.0000     0.0073 *   1.1266 f
+  u_softmax/n5324 (net)          1   0.0005 
+  u_softmax/U4734/ZN (NR3D1BWP16P90)            0.0000     0.0179 *   1.1445 r
+  u_softmax/n5323 (net)          1   0.0011 
+  u_softmax/U21839/ZN (AOAI211D2BWP16P90LVT)    0.0000     0.0147 *   1.1592 f
+  u_softmax/n8609 (net)          3   0.0021 
+  u_softmax/U22183/ZN (AOI31D1BWP16P90LVT)      0.0000     0.0179 *   1.1770 r
+  u_softmax/n8610 (net)          2   0.0034 
+  u_softmax/U22590/Z (BUFFD4BWP16P90LVT)        0.0000     0.0158 *   1.1928 r
+  u_softmax/n8654 (net)          5   0.0088 
+  u_softmax/U7987/ZN (CKND2D4BWP16P90)          0.0000     0.0084 *   1.2012 f
+  u_softmax/n1702 (net)          1   0.0021 
+  u_softmax/U7986/ZN (OAI21D4BWP16P90)          0.0000     0.0084 *   1.2096 r
+  u_softmax/n8706 (net)          3   0.0044 
+  u_softmax/U10421/ZN (OAI22D4BWP16P90)         0.0000     0.0168 *   1.2264 f
+  u_softmax/n8665 (net)          4   0.0045 
+  u_softmax/U7993/ZN (NR4D4BWP16P90)            0.0000     0.0221 *   1.2484 r
+  u_softmax/n3367 (net)          1   0.0020 
+  u_softmax/U7919/ZN (ND3D4BWP16P90)            0.0000     0.0158 *   1.2642 f
+  u_softmax/n3371 (net)          1   0.0018 
+  u_softmax/U23040/ZN (OAI22D4BWP16P90LVT)      0.0000     0.0126 *   1.2768 r
+  u_softmax/n8668 (net)          1   0.0041 
+  u_softmax/U27097/ZN (INR2D8BWP16P90LVT)       0.0000     0.0136 *   1.2904 f
+  u_softmax/n8705 (net)         16   0.0251 
+  u_softmax/U11976/Z (MUX2D2BWP16P90)           0.0000     0.0263 *   1.3167 r
+  u_softmax/n8734 (net)          3   0.0032 
+  u_softmax/U6954/Z (OR2D1BWP16P90)             0.0000     0.0147 *   1.3314 r
+  u_softmax/n4636 (net)          1   0.0010 
+  u_softmax/U8241/ZN (AOI31D2BWP16P90)          0.0000     0.0158 *   1.3471 f
+  u_softmax/n4645 (net)          1   0.0010 
+  u_softmax/U18785/ZN (AOI21D2BWP16P90LVT)      0.0000     0.0147 *   1.3618 r
+  u_softmax/n8715 (net)          2   0.0043 
+  u_softmax/U12506/ZN (OAI21D4BWP16P90)         0.0000     0.0158 *   1.3776 f
+  u_softmax/n4239 (net)          2   0.0041 
+  u_softmax/U14549/ZN (IND2D4BWP16P90)          0.0000     0.0094 *   1.3870 r
+  u_softmax/n6796 (net)          2   0.0031 
+  u_softmax/U15851/Z (MUX2D2BWP16P90)           0.0000     0.0252 *   1.4122 f
+  u_softmax/n8797 (net)          3   0.0035 
+  u_softmax/U4560/ZN (IND2D1BWP20P90)           0.0000     0.0105 *   1.4227 r
+  u_softmax/n6673 (net)          1   0.0009 
+  u_softmax/U15850/ZN (OAI21D2BWP16P90)         0.0000     0.0115 *   1.4343 f
+  u_softmax/n6672 (net)          1   0.0028 
+  u_softmax/U14550/ZN (OAI21D4BWP16P90)         0.0000     0.0137 *   1.4479 r
+  u_softmax/n6857 (net)          2   0.0026 
+  u_softmax/U24777/ZN (AOI21D2BWP16P90LVT)      0.0000     0.0115 *   1.4595 f
+  u_softmax/n6583 (net)          1   0.0016 
+  u_softmax/U23213/ZN (CKNR2D4BWP16P90LVT)      0.0000     0.0105 *   1.4700 r
+  u_softmax/n3676 (net)          3   0.0051 
+  u_softmax/U23211/ZN (IND2D8BWP16P90LVT)       0.0000     0.0115 *   1.4815 f
+  u_softmax/n6797 (net)          3   0.0181 
+  u_softmax/U25773/ZN (CKND12BWP16P90LVT)       0.0000     0.0073 *   1.4889 r
+  u_softmax/n6781 (net)          9   0.0120 
+  u_softmax/U8031/ZN (IND2D4BWP16P90)           0.0000     0.0084 *   1.4973 f
+  u_softmax/n6349 (net)          1   0.0021 
+  u_softmax/U11771/ZN (OAI21D4BWP16P90)         0.0000     0.0084 *   1.5057 r
+  u_softmax/n8849 (net)          3   0.0048 
+  u_softmax/U11772/ZN (OAI21D4BWP16P90)         0.0000     0.0094 *   1.5151 f
+  u_softmax/n8790 (net)          1   0.0009 
+  u_softmax/U11773/ZN (AOI21D2BWP16P90)         0.0000     0.0105 *   1.5256 r
+  u_softmax/n8825 (net)          2   0.0018 
+  u_softmax/U8978/ZN (OAI211D2BWP16P90)         0.0000     0.0210 *   1.5466 f
+  u_softmax/n8796 (net)          1   0.0028 
+  u_softmax/U21954/ZN (NR2D4BWP16P90LVT)        0.0000     0.0126 *   1.5592 r
+  u_softmax/n2125 (net)          2   0.0066 
+  u_softmax/U21953/ZN (AOI21D8BWP16P90LVT)      0.0000     0.0136 *   1.5729 f
+  u_softmax/n8870 (net)         11   0.0174 
+  u_softmax/U7498/ZN (CKND2BWP16P90)            0.0000     0.0136 *   1.5865 r
+  u_softmax/n2936 (net)          2   0.0040 
+  u_softmax/U7091/ZN (OAI21D4BWP16P90)          0.0000     0.0179 *   1.6044 f
+  u_softmax/sub_x_134_B_1_ (net)
+                                 5   0.0098 
+  u_softmax/U5577/Z (BUFFD16BWP16P90)           0.0000     0.0252 *   1.6296 f
+  u_softmax/m_tilde[49] (net)   20   0.0347 
+  u_softmax/U4003/ZN (INR2D2BWP16P90)           0.0000     0.0136 *   1.6432 r
+  u_softmax/n9484 (net)          2   0.0030 
+  u_softmax/U6074/ZN (AOI21D4BWP16P90)          0.0000     0.0094 *   1.6527 f
+  u_softmax/n9482 (net)          3   0.0030 
+  u_softmax/U6073/ZN (OAI21D4BWP16P90)          0.0000     0.0199 *   1.6726 r
+  u_softmax/n9462 (net)          5   0.0086 
+  u_softmax/U25206/ZN (AOI31D4BWP16P90LVT)      0.0000     0.0158 *   1.6884 f
+  u_softmax/n9435 (net)          5   0.0045 
+  u_softmax/U9380/ZN (OAI31D2BWP16P90)          0.0000     0.0179 *   1.7062 r
+  u_softmax/n9398 (net)          1   0.0017 
+  u_softmax/U9381/ZN (XNR2D4BWP16P90)           0.0000     0.0294 *   1.7356 f
+  u_softmax/n9566 (net)          3   0.0062 
+  u_softmax/U5526/ZN (INVD4BWP16P90)            0.0000     0.0084 *   1.7440 r
+  u_softmax/n9556 (net)          4   0.0055 
+  u_softmax/U9588/S (FA1D1BWP16P90)             0.0000     0.0441 *   1.7881 f
+  u_softmax/n9445 (net)          3   0.0024 
+  u_softmax/U14404/ZN (ND2D1BWP16P90)           0.0000     0.0105 *   1.7986 r
+  u_softmax/n2526 (net)          1   0.0009 
+  u_softmax/U2662/ZN (ND3D2BWP16P90)            0.0000     0.0220 *   1.8207 f
+  u_softmax/n9580 (net)          3   0.0045 
+  u_softmax/U11679/ZN (NR2D4BWP16P90)           0.0000     0.0116 *   1.8322 r
+  u_softmax/n9541 (net)          2   0.0015 
+  u_softmax/U9582/ZN (NR2D1BWP16P90)            0.0000     0.0126 *   1.8448 f
+  u_softmax/n2257 (net)          2   0.0024 
+  u_softmax/U9579/ZN (AOI21D2BWP16P90)          0.0000     0.0115 *   1.8564 r
+  u_softmax/n9543 (net)          1   0.0009 
+  u_softmax/U9383/ZN (OAI21D2BWP16P90)          0.0000     0.0105 *   1.8669 f
+  u_softmax/n9574 (net)          2   0.0018 
+  u_softmax/U7903/ZN (IAOI21D2BWP16P90)         0.0000     0.0126 *   1.8795 r
+  u_softmax/n1619 (net)          1   0.0017 
+  u_softmax/U7902/Z (XOR2D4BWP16P90)            0.0000     0.0294 *   1.9089 f
+  u_softmax/n7848 (net)          2   0.0044 
+  u_softmax/U9379/ZN (CKNR2D8BWP16P90)          0.0000     0.0094 *   1.9183 r
+  u_softmax/n3542 (net)          3   0.0043 
+  u_softmax/U9586/ZN (IND2D4BWP16P90)           0.0000     0.0094 *   1.9278 f
+  u_softmax/n2665 (net)          2   0.0024 
+  u_softmax/U6111/ZN (INR2D4BWP16P90)           0.0000     0.0137 *   1.9414 r
+  u_softmax/n2231 (net)          4   0.0060 
+  u_softmax/U1335/ZN (XNR2D2BWP20P90)           0.0000     0.0357 *   1.9771 r
+  u_softmax/n9628 (net)          1   0.0030 
+  u_softmax/U12075/ZN (XNR2D8BWP16P90)          0.0000     0.0284 *   2.0055 f
+  u_softmax/n13471 (net)         9   0.0125 
+  u_softmax/U1065/Z (MUX2D1BWP16P90)            0.0000     0.0304 *   2.0359 r
+  u_softmax/n13469 (net)         3   0.0059 
+  u_softmax/U6293/ZN (CKNR2D4BWP16P90)          0.0000     0.0115 *   2.0475 f
+  u_softmax/n4735 (net)          1   0.0008 
+  u_softmax/U9581/ZN (IAOI21D2BWP16P90)         0.0000     0.0126 *   2.0601 r
+  u_softmax/n4734 (net)          1   0.0016 
+  u_softmax/U6297/ZN (CKND2D4BWP16P90)          0.0000     0.0095 *   2.0695 f
+  u_softmax/P_tilde[932] (net)
+                                 2   0.0026 
+  u_softmax/U9587/S (FA1D1BWP16P90)             0.0000     0.0504 *   2.1199 r
+  u_softmax/n13828 (net)         2   0.0046 
+  u_softmax/U6014/Z (XOR2D4BWP16P90)            0.0000     0.0283 *   2.1483 f
+  u_softmax/n2418 (net)          1   0.0016 
+  u_softmax/U5471/Z (XOR2D4BWP16P90)            0.0000     0.0242 *   2.1724 r
+  u_softmax/n13870 (net)         2   0.0049 
+  u_softmax/U5393/ZN (INVD4BWP16P90)            0.0000     0.0084 *   2.1808 f
+  u_softmax/n1203 (net)          1   0.0048 
+  u_softmax/U5354/ZN (MAOI222D4BWP16P90)        0.0000     0.0136 *   2.1945 r
+  u_softmax/n13855 (net)         3   0.0037 
+  u_softmax/U5355/ZN (MAOI222D1BWP16P90)        0.0000     0.0168 *   2.2113 f
+  u_softmax/n1202 (net)          1   0.0015 
+  u_softmax/U5975/Z (XOR3D4BWP16P90)            0.0000     0.0452 *   2.2564 r
+  u_softmax/n295 (net)           2   0.0028 
+  u_softmax/U5974/ZN (CKNR2D4BWP16P90)          0.0000     0.0115 *   2.2680 f
+  u_softmax/n21090 (net)         3   0.0054 
+  u_softmax/U5482/ZN (NR2D4BWP16P90)            0.0000     0.0136 *   2.2816 r
+  u_softmax/n746 (net)           1   0.0035 
+  u_softmax/U5587/ZN (AOI21D8BWP16P90)          0.0000     0.0168 *   2.2984 f
+  u_softmax/n3479 (net)          6   0.0110 
+  u_softmax/U11650/ZN (OAI21D4BWP16P90)         0.0000     0.0147 *   2.3131 r
+  u_softmax/n21088 (net)         1   0.0030 
+  u_softmax/U11630/ZN (XNR2D8BWP16P90)          0.0000     0.0252 *   2.3383 f
+  u_softmax/l_tilde[116] (net)
+                                 6   0.0067 
+  u_update/U2120/Z (XOR2D4BWP16P90)             0.0000     0.0252 *   2.3635 r
+  u_update/n2928 (net)           2   0.0040 
+  u_update/U2119/ZN (OAI22D4BWP16P90)           0.0000     0.0126 *   2.3761 f
+  u_update/n1127 (net)           3   0.0035 
+  u_update/U863/ZN (CKNR2D2BWP16P90)            0.0000     0.0105 *   2.3866 r
+  u_update/n275 (net)            1   0.0014 
+  u_update/U778/ZN (MOAI22D2BWP16P90)           0.0000     0.0168 *   2.4034 f
+  u_update/n3020 (net)           3   0.0027 
+  u_update/U2241/ZN (XNR3D4BWP16P90)            0.0000     0.0462 *   2.4496 r
+  u_update/n3028 (net)           2   0.0039 
+  u_update/U1674/ZN (NR2D4BWP16P90)             0.0000     0.0073 *   2.4570 f
+  u_update/n1150 (net)           2   0.0023 
+  u_update/U2774/ZN (CKNR2D4BWP16P90)           0.0000     0.0084 *   2.4654 r
+  u_update/n958 (net)            1   0.0019 
+  u_update/U6615/ZN (OAOI211D4BWP16P90LVT)      0.0000     0.0105 *   2.4759 f
+  u_update/n3805 (net)           3   0.0031 
+  u_update/U6614/ZN (OAOI211D4BWP16P90LVT)      0.0000     0.0210 *   2.4969 r
+  u_update/n1518 (net)           8   0.0082 
+  u_update/U2531/ZN (ND3D1BWP16P90)             0.0000     0.0157 *   2.5126 f
+  u_update/n3686 (net)           1   0.0007 
+  u_update/U2006/ZN (ND2D1BWP16P90)             0.0000     0.0115 *   2.5242 r
+  u_update/n3689 (net)           1   0.0017 
+  u_update/U2264/Z (XOR2D4BWP16P90)             0.0000     0.0283 *   2.5525 f
+  u_update/n3833 (net)           2   0.0043 
+  u_update/U3860/ZN (IND2D4BWP16P90)            0.0000     0.0074 *   2.5599 r
+  u_update/n4252 (net)           3   0.0027 
+  u_update/U110/ZN (OAI21D2BWP16P90)            0.0000     0.0126 *   2.5725 f
+  u_update/n409 (net)            1   0.0020 
+  u_update/U2211/ZN (AOI21D4BWP16P90)           0.0000     0.0105 *   2.5830 r
+  u_update/n368 (net)            1   0.0020 
+  u_update/U2210/ZN (OAI21D4BWP16P90)           0.0000     0.0126 *   2.5956 f
+  u_update/n4170 (net)           2   0.0052 
+  u_update/U2251/ZN (AOI21D4BWP16P90)           0.0000     0.0157 *   2.6113 r
+  u_update/n4233 (net)           8   0.0052 
+  u_update/U2341/ZN (OAI21D1BWP16P90)           0.0000     0.0157 *   2.6271 f
+  u_update/n4026 (net)           1   0.0014 
+  u_update/U2340/ZN (XNR2D1BWP16P90)            0.0000     0.0200 *   2.6470 r
+  u_update/li_out[130] (net)     1   0.0006 
+  U45333/Z (AO21D1BWP16P90)                     0.0000     0.0147 *   2.6617 r
+  n1540 (net)                    1   0.0007 
+  li_reg_0__22_/D (DFQD2BWP16P90)               0.0000     0.0000 *   2.6617 r
+  data arrival time                                                   2.6617
+
+  clock clk (rise edge)                         0.0000     2.0000     2.0000
+  clock network delay (ideal)                              0.0000     2.0000
+  clock reconvergence pessimism                            0.0000     2.0000
+  clock uncertainty                                       -0.0100     1.9900
+  li_reg_0__22_/CP (DFQD2BWP16P90)                                    1.9900 r
+  library setup time                                      -0.0140 *   1.9760
+  data required time                                                  1.9760
+  -----------------------------------------------------------------------------
+  data required time                                                  1.9760
+  data arrival time                                                  -2.6617
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                   -0.6857
+
+
+  Startpoint: u_qk/result_reg_0__1__19_
+               (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: li_reg_0__24_
+               (rising edge-triggered flip-flop clocked by clk)
+  Path Group: reg2reg
+  Path Type: max
+  Max Data Paths Derating Factor  : 1.0500(cell)  1.0000(net)
+  Min Clock Paths Derating Factor : 0.9000(cell)  1.1000(net)
+  Max Clock Paths Derating Factor : 1.0500(cell)  1.0000(net)
+
+  Point                       Fanout    Cap      Trans       Incr       Path
+  -----------------------------------------------------------------------------
+  clock clk (rise edge)                         0.0000     0.0000     0.0000
+  clock network delay (ideal)                              0.0000     0.0000
+  u_qk/result_reg_0__1__19_/CP (DFCNQD2BWP16P90)
+                                                0.0000     0.0000     0.0000 r
+  u_qk/result_reg_0__1__19_/Q (DFCNQD2BWP16P90)
+                                                0.0000     0.0483 *   0.0483 f
+  u_qk/result[2251] (net)        3   0.0044 
+  U54746/ZN (NR4D2BWP16P90)                     0.0000     0.0210 *   0.0693 r
+  n183332 (net)                  1   0.0009 
+  U40319/Z (AN3D4BWP16P90)                      0.0000     0.0252 *   0.0945 r
+  n28268 (net)                   1   0.0035 
+  U50140/ZN (AOI21D8BWP16P90)                   0.0000     0.0136 *   0.1081 f
+  n28267 (net)                   1   0.0126 
+  U35535/ZN (CKND16BWP16P90)                    0.0000     0.0136 *   0.1218 r
+  n183337 (net)                 15   0.0325 
+  U31289/ZN (OAI21D2BWP16P90)                   0.0000     0.0126 *   0.1344 f
+  n10917 (net)                   2   0.0028 
+  u_softmax/U15188/ZN (INR2D1BWP16P90)          0.0000     0.0178 *   0.1522 f
+  u_softmax/n8032 (net)          1   0.0017 
+  u_softmax/U11320/ZN (NR3D4BWP16P90)           0.0000     0.0168 *   0.1690 r
+  u_softmax/n5318 (net)          2   0.0039 
+  u_softmax/U10835/ZN (ND3D4BWP16P90)           0.0000     0.0157 *   0.1848 f
+  u_softmax/n5307 (net)          1   0.0020 
+  u_softmax/U8280/ZN (AOI21D4BWP16P90)          0.0000     0.0168 *   0.2016 r
+  u_softmax/n5306 (net)          1   0.0062 
+  u_softmax/U24470/ZN (NR2D12BWP16P90LVT)       0.0000     0.0126 *   0.2142 f
+  u_softmax/n5207 (net)         19   0.0290 
+  u_softmax/U16487/ZN (IAOI21D1BWP16P90)        0.0000     0.0178 *   0.2320 f
+  u_softmax/n8067 (net)          1   0.0006 
+  u_softmax/U14738/ZN (AOI22D1BWP16P90)         0.0000     0.0157 *   0.2478 r
+  u_softmax/n8068 (net)          1   0.0009 
+  u_softmax/U14736/ZN (OAI31D2BWP16P90)         0.0000     0.0105 *   0.2583 f
+  u_softmax/n8078 (net)          1   0.0008 
+  u_softmax/U5277/ZN (OAI21D1BWP20P90)          0.0000     0.0157 *   0.2740 r
+  u_softmax/n7060 (net)          1   0.0008 
+  u_softmax/U25907/ZN (AOI211D2BWP16P90LVT)     0.0000     0.0126 *   0.2866 f
+  u_softmax/n7057 (net)          1   0.0028 
+  u_softmax/U25906/ZN (IND2D8BWP16P90LVT)       0.0000     0.0231 *   0.3097 f
+  u_softmax/n8129 (net)         16   0.0251 
+  u_softmax/U5504/Z (MUX2D2BWP16P90)            0.0000     0.0252 *   0.3349 r
+  u_softmax/n8175 (net)          3   0.0023 
+  u_softmax/U8709/ZN (OAI211D2BWP16P90)         0.0000     0.0147 *   0.3496 f
+  u_softmax/n8144 (net)          1   0.0008 
+  u_softmax/U8010/ZN (AOI211D2BWP16P90)         0.0000     0.0147 *   0.3643 r
+  u_softmax/n8147 (net)          1   0.0011 
+  u_softmax/U27042/ZN (NR2D2BWP16P90LVT)        0.0000     0.0105 *   0.3748 f
+  u_softmax/n8177 (net)          2   0.0037 
+  u_softmax/U25846/ZN (NR2D4BWP16P90LVT)        0.0000     0.0157 *   0.3906 r
+  u_softmax/n6892 (net)          6   0.0113 
+  u_softmax/U12947/Z (MUX2D2BWP16P90)           0.0000     0.0262 *   0.4168 f
+  u_softmax/n8212 (net)          3   0.0029 
+  u_softmax/U5181/ZN (AOI22D2BWP16P90)          0.0000     0.0199 *   0.4368 r
+  u_softmax/n8209 (net)          3   0.0035 
+  u_softmax/U5159/ZN (ND4D1BWP16P90)            0.0000     0.0210 *   0.4578 f
+  u_softmax/n8186 (net)          1   0.0007 
+  u_softmax/U15947/ZN (CKNR2D2BWP16P90)         0.0000     0.0168 *   0.4746 r
+  u_softmax/n8187 (net)          1   0.0021 
+  u_softmax/U24208/ZN (OAI31D4BWP16P90LVT)      0.0000     0.0136 *   0.4882 f
+  u_softmax/n6664 (net)          1   0.0041 
+  u_softmax/U25770/ZN (ND3D8BWP16P90LVT)        0.0000     0.0126 *   0.5008 r
+  u_softmax/n8255 (net)         14   0.0204 
+  u_softmax/U11954/Z (MUX2D2BWP16P90)           0.0000     0.0305 *   0.5313 f
+  u_softmax/n8292 (net)          3   0.0047 
+  u_softmax/U6875/ZN (AOI22D4BWP16P90)          0.0000     0.0126 *   0.5439 r
+  u_softmax/n2191 (net)          1   0.0021 
+  u_softmax/U21965/ZN (ND3D4BWP16P90LVT)        0.0000     0.0147 *   0.5586 f
+  u_softmax/n2260 (net)          2   0.0046 
+  u_softmax/U9297/ZN (CKNR2D8BWP16P90)          0.0000     0.0115 *   0.5701 r
+  u_softmax/n8264 (net)          2   0.0058 
+  u_softmax/U8940/ZN (CKNR2D8BWP16P90)          0.0000     0.0115 *   0.5817 f
+  u_softmax/n8290 (net)          3   0.0094 
+  u_softmax/U5499/Z (MUX2D4BWP16P90)            0.0000     0.0252 *   0.6069 r
+  u_softmax/n8333 (net)          3   0.0046 
+  u_softmax/U5057/ZN (INVD1BWP16P90)            0.0000     0.0084 *   0.6153 f
+  u_softmax/n8314 (net)          1   0.0009 
+  u_softmax/U16979/ZN (AOI22D2BWP16P90)         0.0000     0.0136 *   0.6289 r
+  u_softmax/n8320 (net)          2   0.0018 
+  u_softmax/U6800/ZN (AOI21D2BWP16P90)          0.0000     0.0147 *   0.6436 f
+  u_softmax/n8323 (net)          1   0.0013 
+  u_softmax/U8942/ZN (OAI21D2BWP16P90)          0.0000     0.0168 *   0.6604 r
+  u_softmax/n6793 (net)          1   0.0027 
+  u_softmax/U25825/ZN (NR2D4BWP16P90LVT)        0.0000     0.0105 *   0.6709 f
+  u_softmax/n8344 (net)          3   0.0090 
+  u_softmax/U6801/ZN (CKND2BWP16P90)            0.0000     0.0094 *   0.6804 r
+  u_softmax/n8339 (net)          2   0.0029 
+  u_softmax/U12316/Z (MUX2D2BWP16P90)           0.0000     0.0210 *   0.7014 f
+  u_softmax/n8371 (net)          2   0.0014 
+  u_softmax/U12315/ZN (INVD1BWP16P90)           0.0000     0.0094 *   0.7108 r
+  u_softmax/n8423 (net)          2   0.0016 
+  u_softmax/U4991/ZN (OAI22D1BWP16P90)          0.0000     0.0210 *   0.7318 f
+  u_softmax/n8372 (net)          1   0.0020 
+  u_softmax/U12317/ZN (OAOI211D4BWP16P90)       0.0000     0.0189 *   0.7507 r
+  u_softmax/n8388 (net)          1   0.0021 
+  u_softmax/U21961/ZN (OAI21D4BWP16P90LVT)      0.0000     0.0126 *   0.7633 f
+  u_softmax/n2156 (net)          2   0.0054 
+  u_softmax/U21960/ZN (AOI21D8BWP16P90LVT)      0.0000     0.0200 *   0.7833 r
+  u_softmax/n6795 (net)         16   0.0268 
+  u_softmax/U14950/Z (MUX2D2BWP16P90)           0.0000     0.0294 *   0.8127 f
+  u_softmax/n8473 (net)          4   0.0032 
+  u_softmax/U16118/ZN (MAOI22D1BWP16P90)        0.0000     0.0126 *   0.8253 r
+  u_softmax/n2376 (net)          1   0.0010 
+  u_softmax/U16117/ZN (INR2D2BWP16P90)          0.0000     0.0221 *   0.8473 r
+  u_softmax/n2139 (net)          2   0.0026 
+  u_softmax/U8303/ZN (IND3D4BWP16P90)           0.0000     0.0147 *   0.8620 f
+  u_softmax/n2138 (net)          1   0.0020 
+  u_softmax/U8302/ZN (AOI21D4BWP16P90)          0.0000     0.0179 *   0.8799 r
+  u_softmax/n2137 (net)          1   0.0062 
+  u_softmax/U18414/ZN (NR3D12BWP16P90LVT)       0.0000     0.0126 *   0.8925 f
+  u_softmax/n8475 (net)         16   0.0268 
+  u_softmax/U4895/Z (MUX2D1BWP16P90)            0.0000     0.0263 *   0.9187 r
+  u_softmax/n8524 (net)          3   0.0036 
+  u_softmax/U11138/ZN (CKND2BWP16P90)           0.0000     0.0073 *   0.9261 f
+  u_softmax/n8478 (net)          1   0.0009 
+  u_softmax/U6806/ZN (AOI22D2BWP16P90)          0.0000     0.0137 *   0.9397 r
+  u_softmax/n8479 (net)          1   0.0018 
+  u_softmax/U24554/ZN (ND3D4BWP16P90LVT)        0.0000     0.0126 *   0.9523 f
+  u_softmax/n5341 (net)          2   0.0029 
+  u_softmax/U10706/ZN (INR2D4BWP16P90)          0.0000     0.0147 *   0.9670 r
+  u_softmax/n8495 (net)          2   0.0058 
+  u_softmax/U13574/ZN (CKNR2D8BWP16P90)         0.0000     0.0126 *   0.9796 f
+  u_softmax/n8523 (net)          3   0.0071 
+  u_softmax/U25877/ZN (OAI21D8BWP16P90LVT)      0.0000     0.0126 *   0.9922 r
+  u_softmax/n8545 (net)         14   0.0266 
+  u_softmax/U5507/ZN (ND2D4BWP16P90)            0.0000     0.0126 *   1.0048 f
+  u_softmax/n1539 (net)          1   0.0021 
+  u_softmax/U7835/ZN (OAI21D4BWP16P90)          0.0000     0.0094 *   1.0143 r
+  u_softmax/n8556 (net)          3   0.0040 
+  u_softmax/U7535/ZN (OAI22D4BWP16P90)          0.0000     0.0136 *   1.0279 f
+  u_softmax/n1241 (net)          1   0.0020 
+  u_softmax/U7534/ZN (AOI21D4BWP16P90)          0.0000     0.0126 *   1.0405 r
+  u_softmax/n1240 (net)          1   0.0020 
+  u_softmax/U7395/ZN (OAI21D4BWP16P90)          0.0000     0.0105 *   1.0510 f
+  u_softmax/n1061 (net)          2   0.0021 
+  u_softmax/U6792/ZN (IND2D2BWP16P90)           0.0000     0.0094 *   1.0605 r
+  u_softmax/n1057 (net)          1   0.0018 
+  u_softmax/U6296/ZN (ND3D4BWP16P90)            0.0000     0.0115 *   1.0720 f
+  u_softmax/n548 (net)           1   0.0028 
+  u_softmax/U6295/ZN (AOI21D4BWP16P90)          0.0000     0.0158 *   1.0878 r
+  u_softmax/n8555 (net)          1   0.0041 
+  u_softmax/U25548/ZN (INR2D8BWP16P90LVT)       0.0000     0.0105 *   1.0983 f
+  u_softmax/n8572 (net)         11   0.0175 
+  u_softmax/U4748/Z (MUX2D1BWP16P90)            0.0000     0.0210 *   1.1193 r
+  u_softmax/n8652 (net)          2   0.0016 
+  u_softmax/U15413/ZN (NR2D1BWP16P90)           0.0000     0.0073 *   1.1266 f
+  u_softmax/n5324 (net)          1   0.0005 
+  u_softmax/U4734/ZN (NR3D1BWP16P90)            0.0000     0.0179 *   1.1445 r
+  u_softmax/n5323 (net)          1   0.0011 
+  u_softmax/U21839/ZN (AOAI211D2BWP16P90LVT)    0.0000     0.0147 *   1.1592 f
+  u_softmax/n8609 (net)          3   0.0021 
+  u_softmax/U22183/ZN (AOI31D1BWP16P90LVT)      0.0000     0.0179 *   1.1770 r
+  u_softmax/n8610 (net)          2   0.0034 
+  u_softmax/U22590/Z (BUFFD4BWP16P90LVT)        0.0000     0.0158 *   1.1928 r
+  u_softmax/n8654 (net)          5   0.0088 
+  u_softmax/U7987/ZN (CKND2D4BWP16P90)          0.0000     0.0084 *   1.2012 f
+  u_softmax/n1702 (net)          1   0.0021 
+  u_softmax/U7986/ZN (OAI21D4BWP16P90)          0.0000     0.0084 *   1.2096 r
+  u_softmax/n8706 (net)          3   0.0044 
+  u_softmax/U10421/ZN (OAI22D4BWP16P90)         0.0000     0.0168 *   1.2264 f
+  u_softmax/n8665 (net)          4   0.0045 
+  u_softmax/U7993/ZN (NR4D4BWP16P90)            0.0000     0.0221 *   1.2484 r
+  u_softmax/n3367 (net)          1   0.0020 
+  u_softmax/U7919/ZN (ND3D4BWP16P90)            0.0000     0.0158 *   1.2642 f
+  u_softmax/n3371 (net)          1   0.0018 
+  u_softmax/U23040/ZN (OAI22D4BWP16P90LVT)      0.0000     0.0126 *   1.2768 r
+  u_softmax/n8668 (net)          1   0.0041 
+  u_softmax/U27097/ZN (INR2D8BWP16P90LVT)       0.0000     0.0136 *   1.2904 f
+  u_softmax/n8705 (net)         16   0.0251 
+  u_softmax/U11976/Z (MUX2D2BWP16P90)           0.0000     0.0263 *   1.3167 r
+  u_softmax/n8734 (net)          3   0.0032 
+  u_softmax/U6954/Z (OR2D1BWP16P90)             0.0000     0.0147 *   1.3314 r
+  u_softmax/n4636 (net)          1   0.0010 
+  u_softmax/U8241/ZN (AOI31D2BWP16P90)          0.0000     0.0158 *   1.3471 f
+  u_softmax/n4645 (net)          1   0.0010 
+  u_softmax/U18785/ZN (AOI21D2BWP16P90LVT)      0.0000     0.0147 *   1.3618 r
+  u_softmax/n8715 (net)          2   0.0043 
+  u_softmax/U12506/ZN (OAI21D4BWP16P90)         0.0000     0.0158 *   1.3776 f
+  u_softmax/n4239 (net)          2   0.0041 
+  u_softmax/U14549/ZN (IND2D4BWP16P90)          0.0000     0.0094 *   1.3870 r
+  u_softmax/n6796 (net)          2   0.0031 
+  u_softmax/U15851/Z (MUX2D2BWP16P90)           0.0000     0.0252 *   1.4122 f
+  u_softmax/n8797 (net)          3   0.0035 
+  u_softmax/U4560/ZN (IND2D1BWP20P90)           0.0000     0.0105 *   1.4227 r
+  u_softmax/n6673 (net)          1   0.0009 
+  u_softmax/U15850/ZN (OAI21D2BWP16P90)         0.0000     0.0115 *   1.4343 f
+  u_softmax/n6672 (net)          1   0.0028 
+  u_softmax/U14550/ZN (OAI21D4BWP16P90)         0.0000     0.0137 *   1.4479 r
+  u_softmax/n6857 (net)          2   0.0026 
+  u_softmax/U24777/ZN (AOI21D2BWP16P90LVT)      0.0000     0.0115 *   1.4595 f
+  u_softmax/n6583 (net)          1   0.0016 
+  u_softmax/U23213/ZN (CKNR2D4BWP16P90LVT)      0.0000     0.0105 *   1.4700 r
+  u_softmax/n3676 (net)          3   0.0051 
+  u_softmax/U23211/ZN (IND2D8BWP16P90LVT)       0.0000     0.0115 *   1.4815 f
+  u_softmax/n6797 (net)          3   0.0181 
+  u_softmax/U25773/ZN (CKND12BWP16P90LVT)       0.0000     0.0073 *   1.4889 r
+  u_softmax/n6781 (net)          9   0.0120 
+  u_softmax/U8031/ZN (IND2D4BWP16P90)           0.0000     0.0084 *   1.4973 f
+  u_softmax/n6349 (net)          1   0.0021 
+  u_softmax/U11771/ZN (OAI21D4BWP16P90)         0.0000     0.0084 *   1.5057 r
+  u_softmax/n8849 (net)          3   0.0048 
+  u_softmax/U11772/ZN (OAI21D4BWP16P90)         0.0000     0.0094 *   1.5151 f
+  u_softmax/n8790 (net)          1   0.0009 
+  u_softmax/U11773/ZN (AOI21D2BWP16P90)         0.0000     0.0105 *   1.5256 r
+  u_softmax/n8825 (net)          2   0.0018 
+  u_softmax/U8978/ZN (OAI211D2BWP16P90)         0.0000     0.0210 *   1.5466 f
+  u_softmax/n8796 (net)          1   0.0028 
+  u_softmax/U21954/ZN (NR2D4BWP16P90LVT)        0.0000     0.0126 *   1.5592 r
+  u_softmax/n2125 (net)          2   0.0066 
+  u_softmax/U21953/ZN (AOI21D8BWP16P90LVT)      0.0000     0.0136 *   1.5729 f
+  u_softmax/n8870 (net)         11   0.0174 
+  u_softmax/U7498/ZN (CKND2BWP16P90)            0.0000     0.0136 *   1.5865 r
+  u_softmax/n2936 (net)          2   0.0040 
+  u_softmax/U7091/ZN (OAI21D4BWP16P90)          0.0000     0.0179 *   1.6044 f
+  u_softmax/sub_x_134_B_1_ (net)
+                                 5   0.0098 
+  u_softmax/U5577/Z (BUFFD16BWP16P90)           0.0000     0.0252 *   1.6296 f
+  u_softmax/m_tilde[49] (net)   20   0.0347 
+  u_softmax/U4003/ZN (INR2D2BWP16P90)           0.0000     0.0136 *   1.6432 r
+  u_softmax/n9484 (net)          2   0.0030 
+  u_softmax/U6074/ZN (AOI21D4BWP16P90)          0.0000     0.0094 *   1.6527 f
+  u_softmax/n9482 (net)          3   0.0030 
+  u_softmax/U6073/ZN (OAI21D4BWP16P90)          0.0000     0.0199 *   1.6726 r
+  u_softmax/n9462 (net)          5   0.0086 
+  u_softmax/U25206/ZN (AOI31D4BWP16P90LVT)      0.0000     0.0158 *   1.6884 f
+  u_softmax/n9435 (net)          5   0.0045 
+  u_softmax/U9380/ZN (OAI31D2BWP16P90)          0.0000     0.0179 *   1.7062 r
+  u_softmax/n9398 (net)          1   0.0017 
+  u_softmax/U9381/ZN (XNR2D4BWP16P90)           0.0000     0.0294 *   1.7356 f
+  u_softmax/n9566 (net)          3   0.0062 
+  u_softmax/U5526/ZN (INVD4BWP16P90)            0.0000     0.0084 *   1.7440 r
+  u_softmax/n9556 (net)          4   0.0055 
+  u_softmax/U9588/S (FA1D1BWP16P90)             0.0000     0.0441 *   1.7881 f
+  u_softmax/n9445 (net)          3   0.0024 
+  u_softmax/U14404/ZN (ND2D1BWP16P90)           0.0000     0.0105 *   1.7986 r
+  u_softmax/n2526 (net)          1   0.0009 
+  u_softmax/U2662/ZN (ND3D2BWP16P90)            0.0000     0.0220 *   1.8207 f
+  u_softmax/n9580 (net)          3   0.0045 
+  u_softmax/U11679/ZN (NR2D4BWP16P90)           0.0000     0.0116 *   1.8322 r
+  u_softmax/n9541 (net)          2   0.0015 
+  u_softmax/U9582/ZN (NR2D1BWP16P90)            0.0000     0.0126 *   1.8448 f
+  u_softmax/n2257 (net)          2   0.0024 
+  u_softmax/U9579/ZN (AOI21D2BWP16P90)          0.0000     0.0115 *   1.8564 r
+  u_softmax/n9543 (net)          1   0.0009 
+  u_softmax/U9383/ZN (OAI21D2BWP16P90)          0.0000     0.0105 *   1.8669 f
+  u_softmax/n9574 (net)          2   0.0018 
+  u_softmax/U7903/ZN (IAOI21D2BWP16P90)         0.0000     0.0126 *   1.8795 r
+  u_softmax/n1619 (net)          1   0.0017 
+  u_softmax/U7902/Z (XOR2D4BWP16P90)            0.0000     0.0294 *   1.9089 f
+  u_softmax/n7848 (net)          2   0.0044 
+  u_softmax/U9379/ZN (CKNR2D8BWP16P90)          0.0000     0.0094 *   1.9183 r
+  u_softmax/n3542 (net)          3   0.0043 
+  u_softmax/U9586/ZN (IND2D4BWP16P90)           0.0000     0.0094 *   1.9278 f
+  u_softmax/n2665 (net)          2   0.0024 
+  u_softmax/U6111/ZN (INR2D4BWP16P90)           0.0000     0.0137 *   1.9414 r
+  u_softmax/n2231 (net)          4   0.0060 
+  u_softmax/U1335/ZN (XNR2D2BWP20P90)           0.0000     0.0357 *   1.9771 r
+  u_softmax/n9628 (net)          1   0.0030 
+  u_softmax/U12075/ZN (XNR2D8BWP16P90)          0.0000     0.0284 *   2.0055 f
+  u_softmax/n13471 (net)         9   0.0125 
+  u_softmax/U1065/Z (MUX2D1BWP16P90)            0.0000     0.0304 *   2.0359 r
+  u_softmax/n13469 (net)         3   0.0059 
+  u_softmax/U6293/ZN (CKNR2D4BWP16P90)          0.0000     0.0115 *   2.0475 f
+  u_softmax/n4735 (net)          1   0.0008 
+  u_softmax/U9581/ZN (IAOI21D2BWP16P90)         0.0000     0.0126 *   2.0601 r
+  u_softmax/n4734 (net)          1   0.0016 
+  u_softmax/U6297/ZN (CKND2D4BWP16P90)          0.0000     0.0095 *   2.0695 f
+  u_softmax/P_tilde[932] (net)
+                                 2   0.0026 
+  u_softmax/U9587/S (FA1D1BWP16P90)             0.0000     0.0504 *   2.1199 r
+  u_softmax/n13828 (net)         2   0.0046 
+  u_softmax/U6014/Z (XOR2D4BWP16P90)            0.0000     0.0283 *   2.1483 f
+  u_softmax/n2418 (net)          1   0.0016 
+  u_softmax/U5471/Z (XOR2D4BWP16P90)            0.0000     0.0242 *   2.1724 r
+  u_softmax/n13870 (net)         2   0.0049 
+  u_softmax/U5393/ZN (INVD4BWP16P90)            0.0000     0.0084 *   2.1808 f
+  u_softmax/n1203 (net)          1   0.0048 
+  u_softmax/U5354/ZN (MAOI222D4BWP16P90)        0.0000     0.0136 *   2.1945 r
+  u_softmax/n13855 (net)         3   0.0037 
+  u_softmax/U5355/ZN (MAOI222D1BWP16P90)        0.0000     0.0168 *   2.2113 f
+  u_softmax/n1202 (net)          1   0.0015 
+  u_softmax/U5975/Z (XOR3D4BWP16P90)            0.0000     0.0452 *   2.2564 r
+  u_softmax/n295 (net)           2   0.0028 
+  u_softmax/U5974/ZN (CKNR2D4BWP16P90)          0.0000     0.0115 *   2.2680 f
+  u_softmax/n21090 (net)         3   0.0054 
+  u_softmax/U5482/ZN (NR2D4BWP16P90)            0.0000     0.0136 *   2.2816 r
+  u_softmax/n746 (net)           1   0.0035 
+  u_softmax/U5587/ZN (AOI21D8BWP16P90)          0.0000     0.0168 *   2.2984 f
+  u_softmax/n3479 (net)          6   0.0110 
+  u_softmax/U11650/ZN (OAI21D4BWP16P90)         0.0000     0.0147 *   2.3131 r
+  u_softmax/n21088 (net)         1   0.0030 
+  u_softmax/U11630/ZN (XNR2D8BWP16P90)          0.0000     0.0252 *   2.3383 f
+  u_softmax/l_tilde[116] (net)
+                                 6   0.0067 
+  u_update/U2120/Z (XOR2D4BWP16P90)             0.0000     0.0252 *   2.3635 r
+  u_update/n2928 (net)           2   0.0040 
+  u_update/U2119/ZN (OAI22D4BWP16P90)           0.0000     0.0126 *   2.3761 f
+  u_update/n1127 (net)           3   0.0035 
+  u_update/U863/ZN (CKNR2D2BWP16P90)            0.0000     0.0105 *   2.3866 r
+  u_update/n275 (net)            1   0.0014 
+  u_update/U778/ZN (MOAI22D2BWP16P90)           0.0000     0.0168 *   2.4034 f
+  u_update/n3020 (net)           3   0.0027 
+  u_update/U2241/ZN (XNR3D4BWP16P90)            0.0000     0.0462 *   2.4496 r
+  u_update/n3028 (net)           2   0.0039 
+  u_update/U1674/ZN (NR2D4BWP16P90)             0.0000     0.0073 *   2.4570 f
+  u_update/n1150 (net)           2   0.0023 
+  u_update/U2774/ZN (CKNR2D4BWP16P90)           0.0000     0.0084 *   2.4654 r
+  u_update/n958 (net)            1   0.0019 
+  u_update/U6615/ZN (OAOI211D4BWP16P90LVT)      0.0000     0.0105 *   2.4759 f
+  u_update/n3805 (net)           3   0.0031 
+  u_update/U6614/ZN (OAOI211D4BWP16P90LVT)      0.0000     0.0210 *   2.4969 r
+  u_update/n1518 (net)           8   0.0082 
+  u_update/U2531/ZN (ND3D1BWP16P90)             0.0000     0.0157 *   2.5126 f
+  u_update/n3686 (net)           1   0.0007 
+  u_update/U2006/ZN (ND2D1BWP16P90)             0.0000     0.0115 *   2.5242 r
+  u_update/n3689 (net)           1   0.0017 
+  u_update/U2264/Z (XOR2D4BWP16P90)             0.0000     0.0283 *   2.5525 f
+  u_update/n3833 (net)           2   0.0043 
+  u_update/U3860/ZN (IND2D4BWP16P90)            0.0000     0.0074 *   2.5599 r
+  u_update/n4252 (net)           3   0.0027 
+  u_update/U110/ZN (OAI21D2BWP16P90)            0.0000     0.0126 *   2.5725 f
+  u_update/n409 (net)            1   0.0020 
+  u_update/U2211/ZN (AOI21D4BWP16P90)           0.0000     0.0105 *   2.5830 r
+  u_update/n368 (net)            1   0.0020 
+  u_update/U2210/ZN (OAI21D4BWP16P90)           0.0000     0.0126 *   2.5956 f
+  u_update/n4170 (net)           2   0.0052 
+  u_update/U2251/ZN (AOI21D4BWP16P90)           0.0000     0.0157 *   2.6113 r
+  u_update/n4233 (net)           8   0.0052 
+  u_update/U2343/ZN (OAI21D1BWP16P90)           0.0000     0.0157 *   2.6271 f
+  u_update/n4035 (net)           1   0.0014 
+  u_update/U2342/ZN (XNR2D1BWP16P90)            0.0000     0.0200 *   2.6470 r
+  u_update/li_out[132] (net)     1   0.0006 
+  U45339/Z (AO21D1BWP16P90)                     0.0000     0.0147 *   2.6617 r
+  n1538 (net)                    1   0.0007 
+  li_reg_0__24_/D (DFQD2BWP16P90)               0.0000     0.0000 *   2.6617 r
+  data arrival time                                                   2.6617
+
+  clock clk (rise edge)                         0.0000     2.0000     2.0000
+  clock network delay (ideal)                              0.0000     2.0000
+  clock reconvergence pessimism                            0.0000     2.0000
+  clock uncertainty                                       -0.0100     1.9900
+  li_reg_0__24_/CP (DFQD2BWP16P90)                                    1.9900 r
+  library setup time                                      -0.0140 *   1.9760
+  data required time                                                  1.9760
+  -----------------------------------------------------------------------------
+  data required time                                                  1.9760
+  data arrival time                                                  -2.6617
+  -----------------------------------------------------------------------------
+  slack (VIOLATED)                                                   -0.6857
+
+1
